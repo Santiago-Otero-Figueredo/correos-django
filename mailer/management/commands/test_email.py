@@ -15,14 +15,14 @@ from mailer.gmail_oauth import GmailOAuth
 # VARIABLES DE PRUEBA - Edita estos valores
 # ============================================================
 
-TO = "correo.prueba@gmail.com"
+TO = "sotero@danalyticspro.co"
 NOMBRE = "Usuario"
 SUBJECT = "Correo de prueba - Django"
 
 # Carpeta del template a usar. Opciones:
 #   01_tesis | 02_semilleros | 03_acompañate | 04_curriculos | 99_otros
-TEMPLATE_FOLDER = "01_tesis"
-TEMPLATE_NAME = "prueba.html"
+TEMPLATE_FOLDER = "03_acompañate"
+TEMPLATE_NAME = "7211828_dexia_reporte_acompanamientos.html"
 
 
 # ============================================================
