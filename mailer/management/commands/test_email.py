@@ -15,13 +15,14 @@ from mailer.gmail_oauth import GmailOAuth
 # VARIABLES DE PRUEBA - Edita estos valores
 # ============================================================
 
-TO = "hinatadeross@gmail.com"
-SUBJECT = "Recordatorio Calificación Currículo"
+TO = "correoprueba@gmail.com"
+NOMBRE = "Usuario"
+SUBJECT = "Notificación de Bajo Rendimiento - Acompaña-T"
 
 # Carpeta del template a usar. Opciones:
 #   01_tesis | 02_semilleros | 03_acompañate | 04_curriculos | 99_otros
-TEMPLATE_FOLDER = "04_curriculos"
-TEMPLATE_NAME = "7226576_Recordatorio_Calificacion_Curriculo.html"
+TEMPLATE_FOLDER = "03_acompañate"
+TEMPLATE_NAME = "5668329_Notificaciones_Dexia.html"
 
 
 # ============================================================
@@ -32,9 +33,7 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         self.stdout.write(f"Preparando correo para: {TO}")
 
-        context = {
-            "fecha_limite": "mañana, 14 de agosto de 2025"
-        }
+        context = {}
 
         html = render_to_string(f"email/{TEMPLATE_FOLDER}/{TEMPLATE_NAME}", context)
 
