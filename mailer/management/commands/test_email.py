@@ -15,7 +15,17 @@ from mailer.gmail_oauth import GmailOAuth
 # VARIABLES DE PRUEBA - Edita estos valores
 # ============================================================
 
+<<<<<<< HEAD
 TO = "test@example.com"
+=======
+TO = "hinatadeross@gmail.com"
+SUBJECT = "Notificación de Sistema - Universidad del Valle"
+
+# Carpeta del template a usar. Opciones:
+#   01_tesis | 02_semilleros | 03_acompañate | 04_curriculos | 99_otros
+TEMPLATE_FOLDER = "01_tesis"
+TEMPLATE_NAME = "3665005_DAnalytics_Education_Plantilla_Base.html"
+>>>>>>> origin/johan
 
 TEMPLATES = [
     {
@@ -89,6 +99,7 @@ class Command(BaseCommand):
         enviados = 0
         errores = 0
 
+<<<<<<< HEAD
         for tpl in TEMPLATES:
             self.stdout.write(f"\nEnviando: {tpl['subject']}")
             try:
@@ -103,6 +114,15 @@ class Command(BaseCommand):
                     self.style.ERROR(f"  [FAIL] Error: {e}")
                 )
                 errores += 1
+=======
+        context = {
+            "siglas": "PGT",
+            "asunto": "Actualización del Sistema de Gestión de Tesis",
+            "evento": "Se han abierto las inscripciones para el nuevo período académico",
+            "dominio": "https://tesis.univalle.edu.co/",
+            "entidad": "Escuela de Ingeniería Eléctrica y Electrónica - Universidad del Valle"
+        }
+>>>>>>> origin/johan
 
         self.stdout.write(f"\nResumen: {enviados} enviados, {errores} errores")
 
